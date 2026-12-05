@@ -1,0 +1,134 @@
+[
+ {
+  "c": "Game Top-up",
+  "n": "PUBG Mobile UC",
+  "i": "pubg",
+  "f": "Player ID",
+  "k": [
+   [
+    "60 UC",
+    95
+   ],
+   [
+    "325 UC",
+    480
+   ],
+   [
+    "660 UC",
+    950
+   ],
+   [
+    "1800 UC",
+    2400
+   ],
+   [
+    "3850 UC",
+    4800
+   ]
+  ]
+ },
+ {
+  "c": "Game Top-up",
+  "n": "eFootball Coins",
+  "i": "ef",
+  "f": "Konami ID / eFootball ID",
+  "k": [
+   [
+    "130 Coins",
+    160
+   ],
+   [
+    "300 Coins",
+    360
+   ],
+   [
+    "550 Coins",
+    650
+   ],
+   [
+    "1040 Coins",
+    1200
+   ]
+  ]
+ },
+ {
+  "c": "App Subscriptions",
+  "n": "Google Play Gift Card",
+  "i": "play",
+  "f": "Email (Gmail)",
+  "k": [
+   [
+    "$5",
+    640
+   ],
+   [
+    "$10",
+    1250
+   ],
+   [
+    "$25",
+    3100
+   ]
+  ]
+ },
+ {
+  "c": "App Subscriptions",
+  "n": "YouTube Premium",
+  "i": "yt",
+  "f": "Email (Gmail)",
+  "k": [
+   [
+    "1 Month",
+    150
+   ],
+   [
+    "3 Months",
+    420
+   ]
+  ]
+ },
+ {
+  "c": "App Subscriptions",
+  "n": "Netflix",
+  "i": "nf",
+  "f": "Email (Gmail)",
+  "k": [
+   [
+    "1 Month",
+    350
+   ],
+   [
+    "3 Months",
+    950
+   ]
+  ]
+ },
+ {
+  "c": "App Subscriptions",
+  "n": "Spotify Premium",
+  "i": "sp",
+  "f": "Email (Gmail)",
+  "k": [
+   [
+    "1 Month",
+    150
+   ],
+   [
+    "3 Months",
+    420
+   ]
+  ]
+ },
+ {
+  "c": "AI Subscriptions",
+  "n": "ChatGPT Plus",
+  "i": "gpt",
+  "f": "Email (ChatGPT account)",
+  "k": [
+   [
+    "1 Month",
+    1800
+   ]
+  ]
+ }
+]
